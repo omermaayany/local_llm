@@ -1,4 +1,5 @@
 import time
+from datetime import datetime
 import pandas as pd
 from ollama import Client
 
@@ -76,6 +77,7 @@ for patient in df.columns:
         })
     print(f"Patient {patient}: done ({n_calls} calls)")
 
-output_path = "EgoSurgeryData/results.csv"
+timestamp = datetime.now().strftime("%m%d_%H%M")
+output_path = f"EgoSurgeryData/results/results_{timestamp}.csv"
 pd.DataFrame(results).to_csv(output_path, index=False)
 print(f"\nSaved {len(results)} rows to {output_path}")

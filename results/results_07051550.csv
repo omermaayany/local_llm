@@ -1,0 +1,314 @@
+patient,timestep,current_step,next_step,response,elapsed_sec
+03,0,design,anesthesia,Take suction device from tray.,0.307
+03,1,anesthesia,irrigation,Take suction device from tray.,0.242
+03,2,irrigation,incision,Take suction device from tray.,0.223
+03,3,incision,dissection,Pass scalpel to surgeon.,0.216
+03,4,dissection,design,Pass scalpel to surgeon.,0.227
+03,5,design,anesthesia,Take suction device from tray.,0.22
+03,6,anesthesia,incision,Take suction device from tray.,0.224
+03,7,incision,dissection,Pass scalpel to surgeon.,0.221
+03,8,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.251
+03,9,hemostasis,closure,Pass suture needle to surgeon.,0.232
+03,10,closure,dissection,Pass suture needle to surgeon.,0.241
+03,11,dissection,design,Pass scalpel to surgeon.,0.223
+03,12,design,incision,Take scalpel from tray.,0.214
+03,13,incision,dissection,Pass scalpel to surgeon.,0.214
+03,14,dissection,design,Pass scalpel to surgeon.,0.214
+03,15,design,incision,Take scalpel from tray.,0.221
+03,16,incision,dissection,Pass scalpel to surgeon.,0.221
+03,17,dissection,closure,Take scissors from the tray.,0.226
+03,18,closure,irrigation,Take suction device from tray.,0.222
+03,19,irrigation,closure,Take suction device from tray.,0.226
+04,0,disinfection,design,Take Gauze from tray.,0.239
+04,1,design,anesthesia,Take suction device from tray.,0.227
+04,2,anesthesia,incision,Take suction device from tray.,0.214
+04,3,incision,dissection,Pass scalpel to surgeon.,0.222
+04,4,dissection,design,Pass scalpel to surgeon.,0.22
+04,5,design,incision,Take scalpel from tray.,0.213
+04,6,incision,dissection,Pass scalpel to surgeon.,0.217
+04,7,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.27
+04,8,hemostasis,irrigation,Take suction device from tray.,0.219
+04,9,irrigation,closure,Take suction device from tray.,0.217
+04,10,closure,dressing,Pass Gauze to surgeon.,0.235
+05,0,design,anesthesia,Take suction device from tray.,0.216
+05,1,anesthesia,incision,Take suction device from tray.,0.22
+05,2,incision,dissection,Pass scalpel to surgeon.,0.221
+05,3,dissection,incision,Pass scalpel to surgeon.,0.231
+05,4,incision,dissection,Pass scalpel to surgeon.,0.212
+05,5,dissection,incision,Pass scalpel to surgeon.,0.221
+05,6,incision,dissection,Pass scalpel to surgeon.,0.216
+05,7,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.256
+05,8,hemostasis,dissection,Take Bipolar Forceps from the tray.,0.264
+05,9,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.267
+05,10,hemostasis,dissection,Take Bipolar Forceps from the tray.,0.257
+05,11,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.262
+05,12,hemostasis,dissection,Take Bipolar Forceps from the tray.,0.259
+05,13,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.26
+05,14,hemostasis,incision,Pass Electric Cautery to surgeon.,0.247
+05,15,incision,dissection,Pass scalpel to surgeon.,0.217
+05,16,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.262
+05,17,hemostasis,incision,Pass Electric Cautery to surgeon.,0.244
+05,18,incision,hemostasis,Pass scalpel to surgeon.,0.218
+05,19,hemostasis,dissection,Take Bipolar Forceps from the tray.,0.259
+05,20,dissection,closure,Take scissors from the tray.,0.219
+05,21,closure,dissection,Pass suture needle to surgeon.,0.224
+05,22,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.251
+05,23,hemostasis,dissection,Take Bipolar Forceps from the tray.,0.267
+05,24,dissection,closure,Take scissors from the tray.,0.214
+05,25,closure,dressing,Pass Gauze to surgeon.,0.228
+06,0,disinfection,design,Take Gauze from tray.,0.245
+06,1,design,anesthesia,Take suction device from tray.,0.214
+06,2,anesthesia,incision,Take suction device from tray.,0.22
+06,3,incision,dissection,Pass scalpel to surgeon.,0.216
+06,4,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.259
+06,5,hemostasis,incision,Pass Electric Cautery to surgeon.,0.254
+06,6,incision,dissection,Pass scalpel to surgeon.,0.214
+06,7,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.265
+06,8,hemostasis,dissection,Take Bipolar Forceps from the tray.,0.259
+06,9,dissection,incision,Pass scalpel to surgeon.,0.213
+06,10,incision,dissection,Pass scalpel to surgeon.,0.217
+06,11,dissection,incision,Pass scalpel to surgeon.,0.24
+06,12,incision,dissection,Pass scalpel to surgeon.,0.215
+06,13,dissection,incision,Pass scalpel to surgeon.,0.213
+06,14,incision,dissection,Pass scalpel to surgeon.,0.215
+06,15,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.252
+06,16,hemostasis,dissection,Take Bipolar Forceps from the tray.,0.257
+06,17,dissection,closure,Take scissors from the tray.,0.214
+06,18,closure,dissection,Pass suture needle to surgeon.,0.233
+06,19,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.256
+06,20,hemostasis,dissection,Take Bipolar Forceps from the tray.,0.252
+06,21,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.278
+06,22,hemostasis,dissection,Take Bipolar Forceps from the tray.,0.281
+06,23,dissection,closure,Take scissors from the tray.,0.22
+07,0,disinfection,anesthesia,Take suction device from tray.,0.218
+07,1,anesthesia,incision,Take suction device from tray.,0.222
+07,2,incision,dissection,Pass scalpel to surgeon.,0.232
+07,3,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.255
+07,4,hemostasis,dissection,Take Bipolar Forceps from the tray.,0.262
+07,5,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.257
+07,6,hemostasis,dissection,Take Bipolar Forceps from the tray.,0.266
+07,7,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.252
+07,8,hemostasis,dissection,Take Bipolar Forceps from the tray.,0.255
+07,9,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.256
+07,10,hemostasis,dissection,Take Bipolar Forceps from the tray.,0.252
+07,11,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.262
+07,12,hemostasis,dissection,Take Bipolar Forceps from the tray.,0.26
+07,13,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.259
+07,14,hemostasis,dissection,Take Bipolar Forceps from the tray.,0.253
+07,15,dissection,closure,Take scissors from the tray.,0.222
+07,16,closure,design,Pass suture needle to surgeon.,0.236
+07,17,design,closure,Take scissors from the tray.,0.226
+07,18,closure,incision,Pass suture needle to surgeon.,0.232
+07,19,incision,dissection,Pass scalpel to surgeon.,0.22
+07,20,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.263
+07,21,hemostasis,irrigation,Take suction device from tray.,0.232
+07,22,irrigation,closure,Take suction device from tray.,0.217
+07,23,closure,dissection,Pass suture needle to surgeon.,0.231
+07,24,dissection,closure,Take scissors from the tray.,0.219
+08,0,design,anesthesia,Take suction device from tray.,0.217
+08,1,anesthesia,incision,Take suction device from tray.,0.225
+08,2,incision,dissection,Pass scalpel to surgeon.,0.242
+08,3,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.257
+08,4,hemostasis,dissection,Take Bipolar Forceps from the tray.,0.258
+08,5,dissection,incision,Pass scalpel to surgeon.,0.227
+08,6,incision,dissection,Pass scalpel to surgeon.,0.22
+08,7,dissection,incision,Pass scalpel to surgeon.,0.22
+08,8,incision,dissection,Pass scalpel to surgeon.,0.224
+08,9,dissection,incision,Pass scalpel to surgeon.,0.215
+08,10,incision,dissection,Pass scalpel to surgeon.,0.213
+08,11,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.26
+08,12,hemostasis,dissection,Take Bipolar Forceps from the tray.,0.254
+08,13,dissection,incision,Pass scalpel to surgeon.,0.218
+08,14,incision,dissection,Pass scalpel to surgeon.,0.217
+08,15,dissection,incision,Pass scalpel to surgeon.,0.216
+08,16,incision,dissection,Pass scalpel to surgeon.,0.215
+08,17,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.26
+08,18,hemostasis,dissection,Take Bipolar Forceps from the tray.,0.253
+08,19,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.262
+08,20,hemostasis,dissection,Take Bipolar Forceps from the tray.,0.26
+08,21,dissection,closure,Take scissors from the tray.,0.224
+09,0,disinfection,design,Take Gauze from tray.,0.228
+09,1,design,anesthesia,Take suction device from tray.,0.216
+09,2,anesthesia,incision,Take suction device from tray.,0.219
+09,3,incision,dissection,Pass scalpel to surgeon.,0.218
+12,0,anesthesia,incision,Take suction device from tray.,0.218
+12,1,incision,dissection,Pass scalpel to surgeon.,0.225
+12,2,dissection,closure,Take scissors from the tray.,0.217
+12,3,closure,dissection,Pass suture needle to surgeon.,0.237
+12,4,dissection,closure,Take scissors from the tray.,0.212
+12,5,closure,incision,Pass suture needle to surgeon.,0.231
+12,6,incision,dissection,Pass scalpel to surgeon.,0.224
+12,7,dissection,closure,Take scissors from the tray.,0.214
+12,8,closure,dissection,Pass suture needle to surgeon.,0.24
+12,9,dissection,incision,Pass scalpel to surgeon.,0.217
+12,10,incision,dissection,Pass scalpel to surgeon.,0.216
+12,11,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.263
+12,12,hemostasis,closure,Pass suture needle to surgeon.,0.229
+12,13,closure,irrigation,Take suction device from tray.,0.219
+12,14,irrigation,closure,Take suction device from tray.,0.219
+13,0,anesthesia,incision,Take suction device from tray.,0.219
+13,1,incision,hemostasis,Pass scalpel to surgeon.,0.219
+13,2,hemostasis,dissection,Take Bipolar Forceps from the tray.,0.257
+13,3,dissection,closure,Take scissors from the tray.,0.216
+13,4,closure,dissection,Pass suture needle to surgeon.,0.243
+13,5,dissection,incision,Pass scalpel to surgeon.,0.222
+13,6,incision,dissection,Pass scalpel to surgeon.,0.224
+13,7,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.258
+13,8,hemostasis,dissection,Take Bipolar Forceps from the tray.,0.269
+13,9,dissection,incision,Pass scalpel to surgeon.,0.225
+13,10,incision,dissection,Pass scalpel to surgeon.,0.227
+13,11,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.257
+13,12,hemostasis,closure,Pass suture needle to surgeon.,0.24
+13,13,closure,incision,Pass suture needle to surgeon.,0.229
+13,14,incision,dissection,Pass scalpel to surgeon.,0.214
+13,15,dissection,design,Pass scalpel to surgeon.,0.214
+13,16,design,incision,Take scalpel from tray.,0.223
+13,17,incision,closure,Take scissors from the tray.,0.226
+13,18,closure,incision,Pass suture needle to surgeon.,0.229
+13,19,incision,dissection,Pass scalpel to surgeon.,0.229
+13,20,dissection,closure,Take scissors from the tray.,0.213
+13,21,closure,dissection,Pass suture needle to surgeon.,0.233
+13,22,dissection,incision,Pass scalpel to surgeon.,0.219
+13,23,incision,closure,Take scissors from the tray.,0.218
+13,24,closure,incision,Pass suture needle to surgeon.,0.227
+13,25,incision,dissection,Pass scalpel to surgeon.,0.225
+13,26,dissection,closure,Take scissors from the tray.,0.222
+13,27,closure,incision,Pass suture needle to surgeon.,0.23
+13,28,incision,dissection,Pass scalpel to surgeon.,0.216
+13,29,dissection,closure,Take scissors from the tray.,0.218
+13,30,closure,design,Pass suture needle to surgeon.,0.241
+13,31,design,incision,Take scalpel from tray.,0.217
+13,32,incision,dissection,Pass scalpel to surgeon.,0.222
+13,33,dissection,closure,Take scissors from the tray.,0.214
+13,34,closure,incision,Pass suture needle to surgeon.,0.233
+13,35,incision,closure,Take scissors from the tray.,0.213
+14,0,anesthesia,incision,Take suction device from tray.,0.216
+14,1,incision,dissection,Pass scalpel to surgeon.,0.214
+14,2,dissection,incision,Pass scalpel to surgeon.,0.221
+14,3,incision,dissection,Pass scalpel to surgeon.,0.215
+14,4,dissection,incision,Pass scalpel to surgeon.,0.234
+14,5,incision,dissection,Pass scalpel to surgeon.,0.227
+14,6,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.253
+14,7,hemostasis,dissection,Take Bipolar Forceps from the tray.,0.257
+14,8,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.261
+14,9,hemostasis,dissection,Take Bipolar Forceps from the tray.,0.266
+14,10,dissection,incision,Pass scalpel to surgeon.,0.22
+14,11,incision,dissection,Pass scalpel to surgeon.,0.222
+14,12,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.251
+14,13,hemostasis,dissection,Take Bipolar Forceps from the tray.,0.267
+14,14,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.258
+14,15,hemostasis,dissection,Take Bipolar Forceps from the tray.,0.261
+14,16,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.253
+14,17,hemostasis,dissection,Take Bipolar Forceps from the tray.,0.267
+14,18,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.253
+14,19,hemostasis,dissection,Take Bipolar Forceps from the tray.,0.261
+14,20,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.253
+14,21,hemostasis,dissection,Take Bipolar Forceps from the tray.,0.258
+14,22,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.26
+14,23,hemostasis,dissection,Take Bipolar Forceps from the tray.,0.262
+14,24,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.257
+14,25,hemostasis,dissection,Take Bipolar Forceps from the tray.,0.274
+14,26,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.27
+14,27,hemostasis,dissection,Take Bipolar Forceps from the tray.,0.259
+14,28,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.26
+14,29,hemostasis,dissection,Take Bipolar Forceps from the tray.,0.256
+14,30,dissection,incision,Pass scalpel to surgeon.,0.217
+14,31,incision,dissection,Pass scalpel to surgeon.,0.223
+14,32,dissection,irrigation,Take suction device from tray.,0.223
+14,33,irrigation,dissection,Take suction device from tray.,0.215
+15,0,design,anesthesia,Take suction device from tray.,0.219
+15,1,anesthesia,incision,Take suction device from tray.,0.217
+15,2,incision,dissection,Pass scalpel to surgeon.,0.218
+15,3,dissection,incision,Pass scalpel to surgeon.,0.214
+15,4,incision,dissection,Pass scalpel to surgeon.,0.225
+15,5,dissection,incision,Pass scalpel to surgeon.,0.217
+15,6,incision,dissection,Pass scalpel to surgeon.,0.22
+15,7,dissection,incision,Pass scalpel to surgeon.,0.224
+15,8,incision,dissection,Pass scalpel to surgeon.,0.214
+15,9,dissection,incision,Pass scalpel to surgeon.,0.214
+15,10,incision,dissection,Pass scalpel to surgeon.,0.216
+17,0,dissection,incision,Pass scalpel to surgeon.,0.224
+17,1,incision,dissection,Pass scalpel to surgeon.,0.219
+18,0,disinfection,design,Take Gauze from tray.,0.244
+18,1,design,anesthesia,Take suction device from tray.,0.217
+18,2,anesthesia,incision,Take suction device from tray.,0.233
+18,3,incision,dissection,Pass scalpel to surgeon.,0.216
+18,4,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.264
+18,5,hemostasis,dissection,Take Bipolar Forceps from the tray.,0.27
+18,6,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.259
+18,7,hemostasis,dissection,Take Bipolar Forceps from the tray.,0.26
+18,8,dissection,closure,Take scissors from the tray.,0.216
+18,9,closure,dissection,Pass suture needle to surgeon.,0.233
+19,0,disinfection,design,Take Gauze from tray.,0.241
+19,1,design,anesthesia,Take suction device from tray.,0.22
+19,2,anesthesia,incision,Take suction device from tray.,0.226
+19,3,incision,hemostasis,Pass scalpel to surgeon.,0.218
+19,4,hemostasis,dissection,Take Bipolar Forceps from the tray.,0.263
+19,5,dissection,closure,Take scissors from the tray.,0.224
+19,6,closure,dissection,Pass suture needle to surgeon.,0.235
+19,7,dissection,closure,Take scissors from the tray.,0.213
+19,8,closure,dissection,Pass suture needle to surgeon.,0.231
+19,9,dissection,closure,Take scissors from the tray.,0.217
+19,10,closure,dissection,Pass suture needle to surgeon.,0.237
+19,11,dissection,closure,Take scissors from the tray.,0.217
+19,12,closure,incision,Pass suture needle to surgeon.,0.233
+19,13,incision,dissection,Pass scalpel to surgeon.,0.22
+19,14,dissection,irrigation,Take suction device from tray.,0.235
+19,15,irrigation,design,Take suction device from the tray.,0.232
+19,16,design,dissection,Take Bipolar Forceps from the tray.,0.268
+19,17,dissection,design,Pass scalpel to surgeon.,0.228
+19,18,design,dissection,Take Bipolar Forceps from the tray.,0.27
+19,19,dissection,incision,Pass scalpel to surgeon.,0.235
+19,20,incision,dissection,Pass scalpel to surgeon.,0.228
+19,21,dissection,incision,Pass scalpel to surgeon.,0.221
+19,22,incision,dissection,Pass scalpel to surgeon.,0.226
+19,23,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.259
+19,24,hemostasis,dissection,Take Bipolar Forceps from the tray.,0.267
+19,25,dissection,closure,Take scissors from the tray.,0.23
+19,26,closure,dissection,Pass suture needle to surgeon.,0.232
+19,27,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.268
+19,28,hemostasis,dissection,Take Bipolar Forceps from the tray.,0.262
+19,29,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.26
+19,30,hemostasis,irrigation,Take suction device from tray.,0.232
+19,31,irrigation,hemostasis,Take suction device from tray.,0.217
+19,32,hemostasis,closure,Pass suture needle to surgeon.,0.236
+21,0,design,disinfection,Take suction device from tray.,0.216
+21,1,disinfection,design,Take Gauze from tray.,0.243
+21,2,design,anesthesia,Take suction device from tray.,0.229
+21,3,anesthesia,incision,Take suction device from tray.,0.217
+21,4,incision,dissection,Pass scalpel to surgeon.,0.219
+21,5,dissection,incision,Pass scalpel to surgeon.,0.227
+21,6,incision,dissection,Pass scalpel to surgeon.,0.22
+21,7,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.259
+21,8,hemostasis,dissection,Take Bipolar Forceps from the tray.,0.259
+21,9,dissection,closure,Take scissors from the tray.,0.214
+21,10,closure,dissection,Pass suture needle to surgeon.,0.232
+21,11,dissection,closure,Take scissors from the tray.,0.216
+21,12,closure,dissection,Pass suture needle to surgeon.,0.242
+21,13,dissection,closure,Take scissors from the tray.,0.222
+21,14,closure,irrigation,Take suction device from tray.,0.214
+21,15,irrigation,closure,Take suction device from tray.,0.214
+21,16,closure,dissection,Pass suture needle to surgeon.,0.234
+21,17,dissection,design,Pass scalpel to surgeon.,0.218
+21,18,design,incision,Take scalpel from tray.,0.214
+21,19,incision,dissection,Pass scalpel to surgeon.,0.219
+21,20,dissection,hemostasis,Take Bipolar Forceps from the tray.,0.254
+21,21,hemostasis,closure,Pass suture needle to surgeon.,0.234
+21,22,closure,incision,Pass suture needle to surgeon.,0.231
+21,23,incision,dissection,Pass scalpel to surgeon.,0.216
+21,24,dissection,design,Pass scalpel to surgeon.,0.229
+21,25,design,incision,Take scalpel from tray.,0.214
+21,26,incision,dissection,Pass scalpel to surgeon.,0.219
+21,27,dissection,closure,Take scissors from the tray.,0.215
+21,28,closure,design,Pass suture needle to surgeon.,0.243
+21,29,design,incision,Take scalpel from tray.,0.217
+21,30,incision,dissection,Pass scalpel to surgeon.,0.232
+21,31,dissection,closure,Take scissors from the tray.,0.216
+21,32,closure,dissection,Pass suture needle to surgeon.,0.229
+21,33,dissection,closure,Take scissors from the tray.,0.231
+21,34,closure,dissection,Pass suture needle to surgeon.,0.227
+21,35,dissection,incision,Pass scalpel to surgeon.,0.227
+21,36,incision,dissection,Pass scalpel to surgeon.,0.217
+21,37,dissection,incision,Pass scalpel to surgeon.,0.219
+21,38,incision,closure,Take scissors from the tray.,0.22
+21,39,closure,dressing,Pass Gauze to surgeon.,0.231
