@@ -1,0 +1,627 @@
+patient,timestep,current_step,next_step,response,elapsed_sec
+03,0,design,anesthesia,"Give scalpel to surgeon
+Wait",0.301
+03,1,anesthesia,irrigation,"Give suction device to surgeon
+Wait",0.238
+03,2,irrigation,incision,"Give suction device to surgeon
+Receive Gauze from surgeon",0.295
+03,3,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.286
+03,4,dissection,design,"Give scalpel to surgeon
+Receive scissors from surgeon",0.267
+03,5,design,anesthesia,"Give scalpel to surgeon
+Wait",0.224
+03,6,anesthesia,incision,"Give suction device to surgeon
+Wait",0.228
+03,7,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.278
+03,8,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.269
+03,9,hemostasis,closure,"Give suture needle to surgeon
+Receive scissors from surgeon",0.293
+03,10,closure,dissection,"Give suture needle to surgeon
+Receive scissors from surgeon",0.288
+03,11,dissection,design,"Give scalpel to surgeon
+Receive scissors from surgeon",0.277
+03,12,design,incision,"Give scalpel to surgeon
+Prepare suction device for potential use during incision",0.329
+03,13,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.281
+03,14,dissection,design,"Give scalpel to surgeon
+Receive scissors from surgeon",0.272
+03,15,design,incision,"Give scalpel to surgeon
+Prepare suction device for potential use during incision",0.341
+03,16,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.28
+03,17,dissection,closure,"Give scalpel to surgeon
+Receive scissors from surgeon",0.267
+03,18,closure,irrigation,"Give suture needle to surgeon
+Receive scissors from surgeon",0.276
+03,19,irrigation,closure,"Give suction device to surgeon
+Receive scissors from surgeon",0.268
+04,0,disinfection,design,"Give Gauze to surgeon
+Wait",0.241
+04,1,design,anesthesia,"Give scalpel to surgeon
+Wait",0.226
+04,2,anesthesia,incision,"Give suction device to surgeon
+Wait",0.23
+04,3,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.285
+04,4,dissection,design,"Give scalpel to surgeon
+Receive scissors from surgeon",0.277
+04,5,design,incision,"Give scalpel to surgeon
+Prepare suction device for potential use during incision",0.334
+04,6,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.287
+04,7,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.272
+04,8,hemostasis,irrigation,"Give suction device to surgeon
+Receive scissors from surgeon",0.267
+04,9,irrigation,closure,"Give suction device to surgeon
+Receive scissors from surgeon",0.265
+04,10,closure,dressing,"Give suture needle to surgeon
+Receive scissors from surgeon",0.287
+05,0,design,anesthesia,"Give scalpel to surgeon
+Wait",0.235
+05,1,anesthesia,incision,"Give suction device to surgeon
+Wait",0.224
+05,2,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.284
+05,3,dissection,incision,"Give scalpel to surgeon
+Prepare suction device for potential incision",0.323
+05,4,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.304
+05,5,dissection,incision,"Give scalpel to surgeon
+Prepare suction device for potential incision",0.328
+05,6,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.301
+05,7,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.283
+05,8,hemostasis,dissection,"Give suction device to surgeon
+Receive scissors from surgeon",0.268
+05,9,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.278
+05,10,hemostasis,dissection,"Give suction device to surgeon
+Receive scissors from surgeon",0.294
+05,11,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.295
+05,12,hemostasis,dissection,"Give suction device to surgeon
+Receive scissors from surgeon",0.302
+05,13,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.294
+05,14,hemostasis,incision,"Give suction device to surgeon
+Receive scissors from surgeon",0.274
+05,15,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.287
+05,16,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.27
+05,17,hemostasis,incision,"Give suction device to surgeon
+Receive scissors from surgeon",0.266
+05,18,incision,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.277
+05,19,hemostasis,dissection,"Give suction device to surgeon
+Receive scissors from surgeon",0.275
+05,20,dissection,closure,"Give scalpel to surgeon
+Receive scissors from surgeon",0.276
+05,21,closure,dissection,"Give suture needle to surgeon
+Receive scissors from surgeon",0.291
+05,22,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.268
+05,23,hemostasis,dissection,"Give suction device to surgeon
+Receive scissors from surgeon",0.27
+05,24,dissection,closure,"Give scalpel to surgeon
+Receive scissors from surgeon",0.27
+05,25,closure,dressing,"Give suture needle to surgeon
+Receive scissors from surgeon",0.297
+06,0,disinfection,design,"Give Gauze to surgeon
+Wait",0.25
+06,1,design,anesthesia,"Give scalpel to surgeon
+Wait",0.233
+06,2,anesthesia,incision,"Give suction device to surgeon
+Wait",0.239
+06,3,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.283
+06,4,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.268
+06,5,hemostasis,incision,"Give suction device to surgeon
+Receive scissors from surgeon",0.267
+06,6,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.297
+06,7,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.269
+06,8,hemostasis,dissection,"Give suction device to surgeon
+Receive scissors from surgeon",0.268
+06,9,dissection,incision,"Give scalpel to surgeon
+Prepare suction device for potential incision",0.307
+06,10,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.277
+06,11,dissection,incision,"Give scalpel to surgeon
+Prepare suction device for potential incision",0.301
+06,12,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.281
+06,13,dissection,incision,"Give scalpel to surgeon
+Prepare suction device for potential incision",0.307
+06,14,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.278
+06,15,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.29
+06,16,hemostasis,dissection,"Give suction device to surgeon
+Receive scissors from surgeon",0.28
+06,17,dissection,closure,"Give scalpel to surgeon
+Receive scissors from surgeon",0.265
+06,18,closure,dissection,"Give suture needle to surgeon
+Receive scissors from surgeon",0.291
+06,19,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.27
+06,20,hemostasis,dissection,"Give suction device to surgeon
+Receive scissors from surgeon",0.276
+06,21,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.266
+06,22,hemostasis,dissection,"Give suction device to surgeon
+Receive scissors from surgeon",0.266
+06,23,dissection,closure,"Give scalpel to surgeon
+Receive scissors from surgeon",0.27
+07,0,disinfection,anesthesia,"Give Gauze to surgeon
+Wait",0.255
+07,1,anesthesia,incision,"Give suction device to surgeon
+Wait",0.224
+07,2,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.286
+07,3,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.273
+07,4,hemostasis,dissection,"Give suction device to surgeon
+Receive scissors from surgeon",0.262
+07,5,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.269
+07,6,hemostasis,dissection,"Give suction device to surgeon
+Receive scissors from surgeon",0.267
+07,7,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.27
+07,8,hemostasis,dissection,"Give suction device to surgeon
+Receive scissors from surgeon",0.268
+07,9,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.266
+07,10,hemostasis,dissection,"Give suction device to surgeon
+Receive scissors from surgeon",0.271
+07,11,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.269
+07,12,hemostasis,dissection,"Give suction device to surgeon
+Receive scissors from surgeon",0.27
+07,13,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.263
+07,14,hemostasis,dissection,"Give suction device to surgeon
+Receive scissors from surgeon",0.274
+07,15,dissection,closure,"Give scalpel to surgeon
+Receive scissors from surgeon",0.265
+07,16,closure,design,"Give suture needle to surgeon
+Receive scissors from surgeon",0.293
+07,17,design,closure,"Give scalpel to surgeon
+Wait",0.227
+07,18,closure,incision,"Give suture needle to surgeon
+Receive scissors from surgeon",0.288
+07,19,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.278
+07,20,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.274
+07,21,hemostasis,irrigation,"Give suction device to surgeon
+Receive scissors from surgeon",0.265
+07,22,irrigation,closure,"Give suction device to surgeon
+Receive scissors from surgeon",0.265
+07,23,closure,dissection,"Give suture needle to surgeon
+Receive scissors from surgeon",0.286
+07,24,dissection,closure,"Give scalpel to surgeon
+Receive scissors from surgeon",0.268
+08,0,design,anesthesia,"Give scalpel to surgeon
+Wait",0.231
+08,1,anesthesia,incision,"Give suction device to surgeon
+Wait",0.244
+08,2,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.315
+08,3,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.275
+08,4,hemostasis,dissection,"Give suction device to surgeon
+Receive scissors from surgeon",0.271
+08,5,dissection,incision,"Give scalpel to surgeon
+Prepare suction device for potential incision",0.302
+08,6,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.278
+08,7,dissection,incision,"Give scalpel to surgeon
+Prepare suction device for potential incision",0.321
+08,8,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.283
+08,9,dissection,incision,"Give scalpel to surgeon
+Prepare suction device for potential incision",0.316
+08,10,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.293
+08,11,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.269
+08,12,hemostasis,dissection,"Give suction device to surgeon
+Receive scissors from surgeon",0.281
+08,13,dissection,incision,"Give scalpel to surgeon
+Prepare suction device for potential incision",0.312
+08,14,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.294
+08,15,dissection,incision,"Give scalpel to surgeon
+Prepare suction device for potential incision",0.303
+08,16,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.286
+08,17,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.276
+08,18,hemostasis,dissection,"Give suction device to surgeon
+Receive scissors from surgeon",0.263
+08,19,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.278
+08,20,hemostasis,dissection,"Give suction device to surgeon
+Receive scissors from surgeon",0.266
+08,21,dissection,closure,"Give scalpel to surgeon
+Receive scissors from surgeon",0.263
+09,0,disinfection,design,"Give Gauze to surgeon
+Wait",0.246
+09,1,design,anesthesia,"Give scalpel to surgeon
+Wait",0.222
+09,2,anesthesia,incision,"Give suction device to surgeon
+Wait",0.227
+09,3,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.278
+12,0,anesthesia,incision,"Give suction device to surgeon
+Wait",0.24
+12,1,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.288
+12,2,dissection,closure,"Give scalpel to surgeon
+Receive scissors from surgeon",0.264
+12,3,closure,dissection,"Give suture needle to surgeon
+Receive scissors from surgeon",0.289
+12,4,dissection,closure,"Give scalpel to surgeon
+Receive scissors from surgeon",0.267
+12,5,closure,incision,"Give suture needle to surgeon
+Receive scissors from surgeon",0.285
+12,6,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.298
+12,7,dissection,closure,"Give scalpel to surgeon
+Receive scissors from surgeon",0.264
+12,8,closure,dissection,"Give suture needle to surgeon
+Receive scissors from surgeon",0.275
+12,9,dissection,incision,"Give scalpel to surgeon
+Prepare suction device for potential incision",0.322
+12,10,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.283
+12,11,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.267
+12,12,hemostasis,closure,"Give suture needle to surgeon
+Receive scissors from surgeon",0.278
+12,13,closure,irrigation,"Give suture needle to surgeon
+Receive scissors from surgeon",0.283
+12,14,irrigation,closure,"Give suction device to surgeon
+Receive scissors from surgeon",0.267
+13,0,anesthesia,incision,"Give suction device to surgeon
+Wait",0.238
+13,1,incision,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.264
+13,2,hemostasis,dissection,"Give suction device to surgeon
+Receive scissors from surgeon",0.297
+13,3,dissection,closure,"Give scalpel to surgeon
+Receive scissors from surgeon",0.268
+13,4,closure,dissection,"Give suture needle to surgeon
+Receive scissors from surgeon",0.292
+13,5,dissection,incision,"Give scalpel to surgeon
+Prepare suction device for potential incision",0.31
+13,6,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.29
+13,7,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.265
+13,8,hemostasis,dissection,"Give suction device to surgeon
+Receive scissors from surgeon",0.268
+13,9,dissection,incision,"Give scalpel to surgeon
+Prepare suction device for potential incision",0.304
+13,10,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.278
+13,11,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.264
+13,12,hemostasis,closure,"Give suture needle to surgeon
+Receive scissors from surgeon",0.29
+13,13,closure,incision,"Give suture needle to surgeon
+Receive scissors from surgeon",0.285
+13,14,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.292
+13,15,dissection,design,"Give scalpel to surgeon
+Receive scissors from surgeon",0.267
+13,16,design,incision,"Give scalpel to surgeon
+Prepare suction device for potential use during incision",0.329
+13,17,incision,closure,"Give scalpel to surgeon
+Receive scissors from surgeon",0.268
+13,18,closure,incision,"Give suture needle to surgeon
+Receive scissors from surgeon",0.288
+13,19,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.286
+13,20,dissection,closure,"Give scalpel to surgeon
+Receive scissors from surgeon",0.275
+13,21,closure,dissection,"Give suture needle to surgeon
+Receive scissors from surgeon",0.296
+13,22,dissection,incision,"Give scalpel to surgeon
+Prepare suction device for potential incision",0.307
+13,23,incision,closure,"Give scalpel to surgeon
+Receive scissors from surgeon",0.264
+13,24,closure,incision,"Give suture needle to surgeon
+Receive scissors from surgeon",0.284
+13,25,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.296
+13,26,dissection,closure,"Give scalpel to surgeon
+Receive scissors from surgeon",0.273
+13,27,closure,incision,"Give suture needle to surgeon
+Receive scissors from surgeon",0.279
+13,28,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.289
+13,29,dissection,closure,"Give scalpel to surgeon
+Receive scissors from surgeon",0.267
+13,30,closure,design,"Give suture needle to surgeon
+Receive scissors from surgeon",0.296
+13,31,design,incision,"Give scalpel to surgeon
+Prepare suction device for potential use during incision",0.337
+13,32,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.29
+13,33,dissection,closure,"Give scalpel to surgeon
+Receive scissors from surgeon",0.267
+13,34,closure,incision,"Give suture needle to surgeon
+Receive scissors from surgeon",0.282
+13,35,incision,closure,"Give scalpel to surgeon
+Receive scissors from surgeon",0.271
+14,0,anesthesia,incision,"Give suction device to surgeon
+Wait",0.224
+14,1,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.278
+14,2,dissection,incision,"Give scalpel to surgeon
+Prepare suction device for potential incision",0.314
+14,3,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.283
+14,4,dissection,incision,"Give scalpel to surgeon
+Prepare suction device for potential incision",0.308
+14,5,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.28
+14,6,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.269
+14,7,hemostasis,dissection,"Give suction device to surgeon
+Receive scissors from surgeon",0.269
+14,8,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.262
+14,9,hemostasis,dissection,"Give suction device to surgeon
+Receive scissors from surgeon",0.279
+14,10,dissection,incision,"Give scalpel to surgeon
+Prepare suction device for potential incision",0.312
+14,11,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.286
+14,12,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.266
+14,13,hemostasis,dissection,"Give suction device to surgeon
+Receive scissors from surgeon",0.269
+14,14,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.271
+14,15,hemostasis,dissection,"Give suction device to surgeon
+Receive scissors from surgeon",0.275
+14,16,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.267
+14,17,hemostasis,dissection,"Give suction device to surgeon
+Receive scissors from surgeon",0.276
+14,18,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.272
+14,19,hemostasis,dissection,"Give suction device to surgeon
+Receive scissors from surgeon",0.285
+14,20,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.273
+14,21,hemostasis,dissection,"Give suction device to surgeon
+Receive scissors from surgeon",0.265
+14,22,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.312
+14,23,hemostasis,dissection,"Give suction device to surgeon
+Receive scissors from surgeon",0.269
+14,24,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.28
+14,25,hemostasis,dissection,"Give suction device to surgeon
+Receive scissors from surgeon",0.275
+14,26,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.269
+14,27,hemostasis,dissection,"Give suction device to surgeon
+Receive scissors from surgeon",0.275
+14,28,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.27
+14,29,hemostasis,dissection,"Give suction device to surgeon
+Receive scissors from surgeon",0.273
+14,30,dissection,incision,"Give scalpel to surgeon
+Prepare suction device for potential incision",0.308
+14,31,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.276
+14,32,dissection,irrigation,"Give scalpel to surgeon
+Receive scissors from surgeon",0.284
+14,33,irrigation,dissection,"Give suction device to surgeon
+Receive Gauze from surgeon",0.292
+15,0,design,anesthesia,"Give scalpel to surgeon
+Wait",0.238
+15,1,anesthesia,incision,"Give suction device to surgeon
+Wait",0.235
+15,2,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.281
+15,3,dissection,incision,"Give scalpel to surgeon
+Prepare suction device for potential incision",0.304
+15,4,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.287
+15,5,dissection,incision,"Give scalpel to surgeon
+Prepare suction device for potential incision",0.315
+15,6,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.286
+15,7,dissection,incision,"Give scalpel to surgeon
+Prepare suction device for potential incision",0.306
+15,8,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.293
+15,9,dissection,incision,"Give scalpel to surgeon
+Prepare suction device for potential incision",0.306
+15,10,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.276
+17,0,dissection,incision,"Give scalpel to surgeon
+Prepare suction device for potential incision",0.314
+17,1,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.278
+18,0,disinfection,design,"Give Gauze to surgeon
+Wait",0.24
+18,1,design,anesthesia,"Give scalpel to surgeon
+Wait",0.226
+18,2,anesthesia,incision,"Give suction device to surgeon
+Wait",0.227
+18,3,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.282
+18,4,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.272
+18,5,hemostasis,dissection,"Give suction device to surgeon
+Receive scissors from surgeon",0.268
+18,6,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.265
+18,7,hemostasis,dissection,"Give suction device to surgeon
+Receive scissors from surgeon",0.277
+18,8,dissection,closure,"Give scalpel to surgeon
+Receive scissors from surgeon",0.266
+18,9,closure,dissection,"Give suture needle to surgeon
+Receive scissors from surgeon",0.293
+19,0,disinfection,design,"Give Gauze to surgeon
+Wait",0.25
+19,1,design,anesthesia,"Give scalpel to surgeon
+Wait",0.237
+19,2,anesthesia,incision,"Give suction device to surgeon
+Wait",0.231
+19,3,incision,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.274
+19,4,hemostasis,dissection,"Give suction device to surgeon
+Receive scissors from surgeon",0.264
+19,5,dissection,closure,"Give scalpel to surgeon
+Receive scissors from surgeon",0.265
+19,6,closure,dissection,"Give suture needle to surgeon
+Receive scissors from surgeon",0.281
+19,7,dissection,closure,"Give scalpel to surgeon
+Receive scissors from surgeon",0.278
+19,8,closure,dissection,"Give suture needle to surgeon
+Receive scissors from surgeon",0.28
+19,9,dissection,closure,"Give scalpel to surgeon
+Receive scissors from surgeon",0.277
+19,10,closure,dissection,"Give suture needle to surgeon
+Receive scissors from surgeon",0.3
+19,11,dissection,closure,"Give scalpel to surgeon
+Receive scissors from surgeon",0.276
+19,12,closure,incision,"Give suture needle to surgeon
+Receive scissors from surgeon",0.279
+19,13,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.279
+19,14,dissection,irrigation,"Give scalpel to surgeon
+Receive scissors from surgeon",0.277
+19,15,irrigation,design,"Give suction device to surgeon
+Receive suction cannula from surgeon",0.294
+19,16,design,dissection,"Give scalpel to surgeon
+Wait",0.252
+19,17,dissection,design,"Give scalpel to surgeon
+Receive scissors from surgeon",0.274
+19,18,design,dissection,"Give scalpel to surgeon
+Wait",0.235
+19,19,dissection,incision,"Give scalpel to surgeon
+Prepare suction device for potential incision",0.305
+19,20,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.28
+19,21,dissection,incision,"Give scalpel to surgeon
+Prepare suction device for potential incision",0.312
+19,22,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.278
+19,23,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.264
+19,24,hemostasis,dissection,"Give suction device to surgeon
+Receive scissors from surgeon",0.267
+19,25,dissection,closure,"Give scalpel to surgeon
+Receive scissors from surgeon",0.263
+19,26,closure,dissection,"Give suture needle to surgeon
+Receive scissors from surgeon",0.291
+19,27,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.267
+19,28,hemostasis,dissection,"Give suction device to surgeon
+Receive scissors from surgeon",0.272
+19,29,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.273
+19,30,hemostasis,irrigation,"Give suction device to surgeon
+Receive scissors from surgeon",0.268
+19,31,irrigation,hemostasis,"Give suction device to surgeon
+Receive Gauze from surgeon",0.291
+19,32,hemostasis,closure,"Give suture needle to surgeon
+Receive scissors from surgeon",0.282
+21,0,design,disinfection,"Give scalpel to surgeon
+Wait",0.228
+21,1,disinfection,design,"Give Gauze to surgeon
+Wait",0.241
+21,2,design,anesthesia,"Give scalpel to surgeon
+Wait",0.224
+21,3,anesthesia,incision,"Give suction device to surgeon
+Wait",0.233
+21,4,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.288
+21,5,dissection,incision,"Give scalpel to surgeon
+Prepare suction device for potential incision",0.307
+21,6,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.288
+21,7,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.271
+21,8,hemostasis,dissection,"Give suction device to surgeon
+Receive scissors from surgeon",0.27
+21,9,dissection,closure,"Give scalpel to surgeon
+Receive scissors from surgeon",0.263
+21,10,closure,dissection,"Give suture needle to surgeon
+Receive scissors from surgeon",0.285
+21,11,dissection,closure,"Give scalpel to surgeon
+Receive scissors from surgeon",0.273
+21,12,closure,dissection,"Give suture needle to surgeon
+Receive scissors from surgeon",0.283
+21,13,dissection,closure,"Give scalpel to surgeon
+Receive scissors from surgeon",0.263
+21,14,closure,irrigation,"Give suture needle to surgeon
+Receive scissors from surgeon",0.29
+21,15,irrigation,closure,"Give suction device to surgeon
+Receive scissors from surgeon",0.267
+21,16,closure,dissection,"Give suture needle to surgeon
+Receive scissors from surgeon",0.28
+21,17,dissection,design,"Give scalpel to surgeon
+Receive scissors from surgeon",0.267
+21,18,design,incision,"Give scalpel to surgeon
+Prepare suction device for potential use during incision",0.335
+21,19,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.282
+21,20,dissection,hemostasis,"Give scalpel to surgeon
+Receive scissors from surgeon",0.271
+21,21,hemostasis,closure,"Give suture needle to surgeon
+Receive scissors from surgeon",0.283
+21,22,closure,incision,"Give suture needle to surgeon
+Receive scissors from surgeon",0.28
+21,23,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.287
+21,24,dissection,design,"Give scalpel to surgeon
+Receive scissors from surgeon",0.283
+21,25,design,incision,"Give scalpel to surgeon
+Prepare suction device for potential use during incision",0.34
+21,26,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.276
+21,27,dissection,closure,"Give scalpel to surgeon
+Receive scissors from surgeon",0.275
+21,28,closure,design,"Give suture needle to surgeon
+Receive scissors from surgeon",0.288
+21,29,design,incision,"Give scalpel to surgeon
+Prepare suction device for potential use during incision",0.349
+21,30,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.287
+21,31,dissection,closure,"Give scalpel to surgeon
+Receive scissors from surgeon",0.265
+21,32,closure,dissection,"Give suture needle to surgeon
+Receive scissors from surgeon",0.284
+21,33,dissection,closure,"Give scalpel to surgeon
+Receive scissors from surgeon",0.271
+21,34,closure,dissection,"Give suture needle to surgeon
+Receive scissors from surgeon",0.289
+21,35,dissection,incision,"Give scalpel to surgeon
+Prepare suction device for potential incision",0.306
+21,36,incision,dissection,"Give scalpel to surgeon
+Receive scalpel from surgeon",0.288
+21,37,dissection,incision,"Give scalpel to surgeon
+Prepare suction device for potential incision",0.31
+21,38,incision,closure,"Give scalpel to surgeon
+Receive scissors from surgeon",0.276
+21,39,closure,dressing,"Give suture needle to surgeon
+Receive scissors from surgeon",0.288
